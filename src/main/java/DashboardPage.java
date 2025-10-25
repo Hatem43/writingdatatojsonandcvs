@@ -33,7 +33,6 @@ public class DashboardPage extends LoginPage {
     public void openMaster_Supplier() {
         driver.element().click(Supplier);
     }
-
-
+    
 
 }

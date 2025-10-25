@@ -1,7 +1,0 @@
-[ReportManager] Type "Username *" @23-10-2025 01:12:59.0954 AM
-[ReportManager] Get current url "http://192.168.1.60/auth/login". @23-10-2025 01:12:59.0961 AM
-[ReportManager] Type "Password * Forgot Password?" @23-10-2025 01:13:00.0070 AM
-[ReportManager] Click "By.xpath: //span[@class='p-button-label']" @23-10-2025 01:13:05.0147 AM
-[ReportManager] Click "Master" @23-10-2025 01:13:10.0282 AM
-[ReportManager] Click "By.xpath: //li[2]//tilde-theme-accordion[1]//header[1]//a[1]" @23-10-2025 01:13:10.0477 AM
-[ReportManager] Click "By.xpath: //a[@href='/master/supplier/supplier']//span[contains(text(),'Supplier')]" @23-10-2025 01:13:10.0581 AM
