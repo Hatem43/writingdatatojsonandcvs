@@ -1,1 +1,1 @@
-Automation testing using Shaft with writing data to Json and csv 
+Automation testing for writing data to Json and csv using Shaft
